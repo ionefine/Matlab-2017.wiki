@@ -13,3 +13,5 @@ You will be dealing with 2 repositories.
 * The first respository contains code that I am producing in class that you can download (PULL) onto your computer. This will be called Matlab-2017 on the GitHub repository, and Matlab-2017_local on your computer.
 
 * The second is code that you are going to upload (PUSH) onto Github that you write. This will be called Matlab-2017_RobinConfused_local on your computer and Matlab-2017_RobinConfused on GitHub. The actual names don't matter, but we're all going to follow instructions for now since straying off the path is a really bad idea.
+
+![local and remotes in GitHub](https://github.com/ionefine/Matlab-2017/blob/master/GitHub_local_remote.jpg)
