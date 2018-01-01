@@ -2,9 +2,8 @@ So by now you will have realized that this entire class will be run through Git.
 
 Why?
 
-Because Git really will be an essential tool for your generation of scientists (my generation is just confused to be perfectly honest). As journals reduce Methods sections (and as methods and code get too complicated to explain in words) the idea of open source code is going to be more and more important. Git also allows you to document the code decisions you make along the way so you don't end up with code called "main_figure_verFinal1_rev3_rev6_2017_15_1.m". 
+Because Git really will be an essential tool for your generation of scientists (my generation is just confused about git to be perfectly honest). As journals reduce Methods sections (and as methods and code get too complicated to explain in words) the idea of open source code is going to be more and more important. Git also allows you to document the code decisions you make along the way so you don't end up with code called "main_figure_verFinal1_rev3_rev6_2017_15_1.m". 
 
-So, I'm not going to pretend, this is going to be deeply ugly for all of us. But all of us will be better for it.
+So, I'm not going to pretend, this is going to be deeply ugly for all of us. But all of us will be better, stronger coders for it.
 
-So what is this horrible thing called Git?
-
+So what is this horrible thing called Git? Git is a "version control system". You've almost certainly used version control with word - tracked changes where the authors are coded in different colors. Git is like that. Except, the document isn't passed to one person to the next, accumulating a name like "main_figure_verFinal1_rev3_rev6_2017_15_1_INB_GMB_RSK.docx". Instead the document sits in a central repository (github for us) which keeps track of all this for us.
