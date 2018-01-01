@@ -1,0 +1,10 @@
+So by now you will have realized that this entire class will be run through Git. This is going to be horrible for all of us. For you, because Git will be confusing and you won't know what to do. For me, because Git will be confusing and neither of us will know what to do, which will make you really irritated. 
+
+Why?
+
+Because Git really will be an essential tool for your generation of scientists (my generation is just confused to be perfectly honest). As journals reduce Methods sections (and as methods and code get too complicated to explain in words) the idea of open source code is going to be more and more important. Git also allows you to document the code decisions you make along the way so you don't end up with code called "main_figure_verFinal1_rev3_rev6_2017_15_1.m". 
+
+So, I'm not going to pretend, this is going to be deeply ugly for all of us. But all of us will be better for it.
+
+So what is this horrible thing called Git?
+
