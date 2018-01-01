@@ -10,6 +10,6 @@ __(The great news about that is I’m not allowed to profit from the sale, so yo
 
 3.	The class is going to be run through GitHub. You will need to create an account on Github. For now, just create the account. THEN STOP! We'll go through setting everything up on the first day of class. 
 
-4. I'd also recommend downloading (the free version) of [GitKraken](https://www.gitkraken.com/). Again, just download and install it. THEN STOP! We'll go through setting it up on the first day of class.
+4. I'd also recommend downloading (the free version) of [GitKraken](https://www.gitkraken.com/). Again, just download and install it. THEN STOP! DO NOT CREATE AN ACCOUNT!!! We'll go through setting it up on the first day of class.
 
 That's it, see you soon!
