@@ -6,4 +6,4 @@ Office hours are 3-4, Mon-Wed or by arrangement. But please email me (ionefine@u
 
 Please begin by reading the [class syllabus](https://github.com/ionefine/Matlab-2017/wiki/Course-objectives,-grading-etc.).
 
-Here are the instructions for the task list before the first day of class.
+Here are the instructions for the task list [before the first day of class](https://github.com/ionefine/Matlab-2017/wiki/Task-list-before-the-first-day-of-class).
