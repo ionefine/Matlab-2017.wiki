@@ -7,3 +7,9 @@ Because Git really will be an essential tool for your generation of scientists (
 So, I'm not going to pretend, this is going to be deeply ugly for all of us. But all of us will be better, stronger coders for it.
 
 So what is this horrible thing called Git? Git is a "version control system". You've almost certainly used version control with word - tracked changes where the authors are coded in different colors. Git is like that. Except, the document isn't passed to one person to the next, accumulating a name like "main_figure_verFinal1_rev3_rev6_2017_15_1_INB_GMB_RSK.docx". Instead the document sits in a central repository (github for us) which keeps track of all this for us.
+
+You will be dealing with 2 repositories. 
+
+* The first respository contains code that I am producing in class that you can download (PULL) onto your computer. This will be called Matlab-2017 on the GitHub repository, and Matlab-2017_local on your computer.
+
+* The second is code that you are going to upload (PUSH) onto Github that you write. This will be called Matlab-2017_RobinConfused_local on your computer and Matlab-2017_RobinConfused on GitHub. The actual names don't matter, but we're all going to follow instructions for now since straying off the path is a really bad idea.
