@@ -1,5 +1,5 @@
 Welcome to the Matlab-2017 wiki!
 
-Please begin by reading the class syllabus [class syllabus](https://github.com/ionefine/Matlab-2017/wiki/Course-objectives,-grading-etc).
+Please begin by reading the class syllabus [class syllabus](https://github.com/ionefine/Matlab-2017/wiki/Course-objectives,-grading-etc.).
 
 Here are the instructions for what should be done before the first day of class.
