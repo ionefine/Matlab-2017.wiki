@@ -1,1 +1,5 @@
 Welcome to the Matlab-2017 wiki!
+
+Please begin by reading the class syllabus here.
+
+Here are the instructions for what should be done before the first day of class.
